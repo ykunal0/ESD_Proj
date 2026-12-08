@@ -48,7 +48,7 @@ INSERT INTO placement (organisation, profile, description, intake, minimum_grade
 
 -- All students graduate in 2026. placement_id = the final offer they accepted (NULL = unplaced).
 INSERT INTO students (roll_number, first_name, last_name, email, cgpa, graduation_year, domain, placement_id) VALUES
- ('MT2024001',  'Kunal',   'Yadav',    'your.student.account@gmail.com', 8.30, 2026, 1, NULL),  -- 1
+ ('MT2026047',  'Kunal',   'Yadav',    'your.student.account@gmail.com', 8.30, 2026, 1, NULL),  -- 1
  ('MT2024002',  'Rahul',   'Sharma',   'rahul@example.com',              8.70, 2026, 1, 4),     -- 2
  ('MT2024003',  'Priya',   'Nair',     'priya@example.com',              7.40, 2026, 1, NULL),  -- 3
  ('MT2024004',  'Karan',   'Mehta',    'karan.mehta@example.com',        8.40, 2026, 1, 1),     -- 4
@@ -71,7 +71,7 @@ INSERT INTO placement_student (placement_id, student_id, cv_application, accepta
  (1,  8, 'cv/MTE2024002.pdf', 'SELECTED', '2025-09-15'),
  (1,  3, 'cv/MT2024003.pdf',  'REJECTED', '2025-09-15'),
  (1,  6, 'cv/MT2024006.pdf',  'REJECTED', '2025-09-15'),
- (1,  1, 'cv/MT2024001.pdf',  'REJECTED', '2025-09-15'),
+ (1,  1, 'cv/MT2026047.pdf',  'REJECTED', '2025-09-15'),
  (5, 12, 'cv/IMT2021003.pdf', 'SELECTED', '2025-09-30'),
  (5, 13, 'cv/IMT2021004.pdf', 'REJECTED', '2025-09-30'),
  (5,  9, 'cv/MTE2024003.pdf', 'REJECTED', '2025-09-30'),
@@ -80,7 +80,7 @@ INSERT INTO placement_student (placement_id, student_id, cv_application, accepta
  (3,  5, 'cv/MT2024005.pdf',  'SELECTED', '2025-10-20'),
  (3, 14, 'cv/MS2024001.pdf',  'REJECTED', '2025-10-20'),
  (4,  2, 'cv/MT2024002.pdf',  'SELECTED', '2025-11-10'),
- (4,  1, 'cv/MT2024001.pdf',  'APPLIED',  '2025-11-10'),
+ (4,  1, 'cv/MT2026047.pdf',  'APPLIED',  '2025-11-10'),
  (4,  3, 'cv/MT2024003.pdf',  'REJECTED', '2025-11-10'),
  (6,  7, 'cv/MTE2024001.pdf', 'SELECTED', '2025-12-01'),
  (6,  8, 'cv/MTE2024002.pdf', 'REJECTED', '2025-12-01');   -- Rohit: rejected by Orbit, selected by Acme
